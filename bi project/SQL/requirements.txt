@@ -1,0 +1,8 @@
+# Install from the project root (Windows / Antigravity terminal):
+# py -m pip install -r requirements.txt
+# System prerequisites: SQL Server and Microsoft ODBC Driver 18 for SQL Server.
+# The system prerequisites are not installed by pip.
+
+pandas
+openpyxl
+pyodbc

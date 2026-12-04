@@ -1,0 +1,3 @@
+Open a terminal in this project folder.
+py -m pip install -r requirements.txt
+py -m jupyterlab

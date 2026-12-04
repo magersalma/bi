@@ -1,0 +1,15 @@
+Run UTC: 2026-12-03T23:18:48.630666+00:00
+Server: localhost
+Database: US_Housing_DW
+Output: sql_modeled_dataset.xlsx
+Reference: Modeled_Dataset_2002_2016(1).xlsx
+
+PASS DimState: 51 rows | all columns, keys and values match
+PASS DimQuarter: 60 rows | all columns, keys and values match
+PASS HPI_State: 3,060 rows | all columns, keys and values match
+PASS Mortgage_Risk: 3,060 rows | all columns, keys and values match
+PASS Rates_Weekly: 783 rows | all columns, keys and values match
+PASS Rates_Quarterly: 60 rows | all columns, keys and values match
+PASS ML_State_Quarter: 3,060 rows | all columns, keys and values match
+
+OVERALL: PASS (7/7 data sheets matched)
